@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,20 +13,33 @@
       color: #1d2433;
       background: #fff;
     }
+
     main {
       max-width: 600px;
     }
+
+    .flex-1 {
+      flex: 1;
+    }
+
     .hint {
       margin: 0 0 24px;
       font-size: 16px;
     }
+
     .downloads {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .download-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
     }
-    .downloads a {
+
+    .download-item a {
       display: inline-block;
       padding: 8px 16px;
       border: 1px solid #1d4ed8;
@@ -35,22 +49,69 @@
       text-decoration: none;
       font-size: 15px;
     }
-    .downloads span {
+
+    .download-item span {
       color: #999;
     }
-    .downloads a:hover {
+
+    .download-item a:hover {
       background: #eff6ff;
     }
   </style>
 </head>
+
 <body>
   <main>
     <p class="hint">建议先阅读使用说明</p>
     <p class="hint">下载列表：</p>
     <div class="downloads">
-      <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.1/WXWorkExport_v3.2.1.zip">企微导出 v3.2.1 下载</a>
-      <span>2026-12-15</span>
+      <div class="download-item">
+        <div class="flex-1">
+          <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.1/WXWorkExport_v3.2.1.zip">企微导出
+            v3.2.1.zip 下载</a>
+          <span>156 MB</span>
+        </div>
+        <span>2026-12-15</span>
+      </div>
+      <div class="download-item">
+        <div class="flex-1">
+          <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.2/WXWorkExport_v3.2.2.zip">企微导出
+            v3.2.2.zip 下载</a>
+          <span>73.5 MB</span>
+        </div>
+        <span>2026-12-24</span>
+      </div>
+      <div class="download-item">
+        <div class="flex-1">
+          <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.2/WXWorkExport_v3.2.2.7z">企微导出
+            v3.2.2.7z 下载</a>
+          <span>51.5 MB</span>
+        </div>
+        <span>2026-12-24</span>
+      </div>
+      <div class="download-item">
+        <div class="flex-1">
+          <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.2/WXWorkExport_v3.2.2_OCR.zip">企微导出
+            v3.2.2_OCR扩展包.zip 下载</a>
+          <span>71.1 MB</span>
+        </div>
+        <span>2026-12-24</span>
+      </div>
+      <div class="download-item">
+        <div class="flex-1">
+          <a href="https://github.com/kabumie/kabumie.github.io/releases/download/v3.2.2/WXWorkExport_v3.2.2_OCR.7z">企微导出
+            v3.2.2_OCR扩展包.7z 下载</a>
+          <span>49.4 MB</span>
+        </div>
+        <span>2026-12-24</span>
+      </div>
+      <div class="download-info">
+        <p>v3.2.2 更新说明：</p>
+        <p>功能与 v3.2.1 一样，只做了打包相关优化，将「单会话导出」拆分成了独立的 OCR扩展包 ，可根据个人需要单独下载，基础包中只有「全量导出」功能。</p>
+        <p>另外提供了体积更小的 7z 压缩包下载（7z 对工具内大量的二进制文件压缩略较高），两种压缩包内容一样。</p>
+      </div>
     </div>
   </main>
 </body>
+
 </html>
